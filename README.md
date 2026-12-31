@@ -1,5 +1,7 @@
 # MF65
 
+> **This repository has moved.** MF65-EAVA and MF65-ShiftSide are now maintained in [MF60](https://github.com/my-fi-25073/MF60).
+
 MF series PCBs are designed to hold switches securely in plateless builds and fit most keyboards that share the same layout.
 
 | Model | Layout | PCB |
